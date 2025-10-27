@@ -1,1 +1,14 @@
 # **# Welcome to the hello-world wiki!**
+This page will guide you through the absolute basics of GitHub, Git, and version control. By the end, you'll have successfully created a local project and pushed it to a remote repository.
+## Information
+Your typical development cycle involves three main actions to get your local changes onto GitHub:
+### 3rd Heading
+Follow these steps to create your first repository and file.
+
+# Steps to Create the Repo
+
+Create a new file named hello.txt inside this folder (you can use your text editor or the terminal command below):
+
+echo "Hello, GitHub Training!" > hello.txt
+
+git status

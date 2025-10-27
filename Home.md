@@ -31,6 +31,3 @@ git commit
 * Pradeep Kumar M
 + Papinder Singh
 
-1. Veera
-2. Pradeep
-3. Papinder

@@ -12,3 +12,12 @@ Create a new file named hello.txt inside this folder (you can use your text edit
 echo "Hello, GitHub Training!" > hello.txt
 
 > git status
+
+Some basic Git commands are:
+```
+git status
+git add
+git commit
+```
+
+[Reference Guide] https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax

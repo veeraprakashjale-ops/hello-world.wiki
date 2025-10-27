@@ -11,4 +11,4 @@ Create a new file named hello.txt inside this folder (you can use your text edit
 
 echo "Hello, GitHub Training!" > hello.txt
 
-git status
+> git status

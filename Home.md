@@ -25,3 +25,12 @@ git commit
 ![Screenshot of a comment on a GitHub issue showing an image, added in the Markdown, of an Octocat smiling and raising a tentacle.](https://myoctocat.com/assets/images/base-octocat.svg)
 
 ![This is sample image.](https://sxcontent9668.azureedge.us/cms-assets/assets/Starlink_G17_5_Vertical_Horiz_8796_Desktop_a7c0275d8a.jpg)
+
+
+- Veera Prakash Jale
+* Pradeep Kumar M
++ Papinder Singh
+
+1. Veera
+2. Pradeep
+3. Papinder

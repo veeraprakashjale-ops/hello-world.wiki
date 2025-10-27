@@ -1,2 +1,2 @@
-A footnote can also have multiple lines[^2].
+[^1]: My reference
 
